@@ -89,10 +89,10 @@ Each configuration (`all`, `easy`, `medium`, `hard`, `very_hard`) exposes a `tes
 from datasets import load_dataset
 
 # Default configuration ("all", 40 examples)
-ds = load_dataset("nimarasekh/ct-benchmark", split="test")  # replace with your HF repo ID if mirrored
+ds = load_dataset("nimarasekh/category-theory-benchmark", split="test")
 
 # A single difficulty tier (10 examples)
-ds_hard = load_dataset("nimarasekh/ct-benchmark", "hard", split="test")
+ds_hard = load_dataset("nimarasekh/category-theory-benchmark", "hard", split="test")
 ```
 
 ### Reading the JSONL files directly
